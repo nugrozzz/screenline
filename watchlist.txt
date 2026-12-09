@@ -1,0 +1,9 @@
+# ScreenLine sample watchlist — one Solana mint per line.
+# Lines starting with # are comments. Symbols are resolved live from
+# DexScreener at run time; the comments below are only a reading aid.
+# Mints verified against Solscan / project registries on 9 Dec 2026.
+
+DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263   # BONK
+EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm   # WIF (dogwifhat)
+JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN   # JUP (Jupiter)
+7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr   # POPCAT

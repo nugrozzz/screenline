@@ -1,0 +1,108 @@
+{
+  "tool": "screenline",
+  "version": 1,
+  "runs": [
+    {
+      "run_id": 1,
+      "timestamp_wib": "2026-12-09 19:15",
+      "timestamp_utc": "2026-12-09T12:15:46Z",
+      "entries": {
+        "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": {
+          "symbol": "Bonk",
+          "score": 31,
+          "verdict": "Caution",
+          "price_usd": "0.000001871",
+          "top_reasons": [
+            "modest liquidity $183,861 (< $500K) (+10)",
+            "30d change -31.1% (+10)",
+            "drawdown from 30d high -34.9% (+3)"
+          ]
+        },
+        "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": {
+          "symbol": "$WIF",
+          "score": 43,
+          "verdict": "Caution",
+          "price_usd": "0.1146",
+          "top_reasons": [
+            "sell pressure: 54 sells vs 5 buys in 1h (+25)",
+            "30d change -28.0% (+10)",
+            "drawdown from 30d high -28.7% (+3)"
+          ]
+        },
+        "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": {
+          "symbol": "JUP",
+          "score": 61,
+          "verdict": "Avoid",
+          "price_usd": "0.1971",
+          "top_reasons": [
+            "modest liquidity $417,249 (< $500K) (+10)",
+            "sell pressure: 145 sells vs 107 buys in 1h (+25)",
+            "30d change -17.4% (+5)"
+          ]
+        },
+        "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": {
+          "symbol": "POPCAT",
+          "score": 43,
+          "verdict": "Caution",
+          "price_usd": "0.02464",
+          "top_reasons": [
+            "sell pressure: 26 sells vs 7 buys in 1h (+25)",
+            "30d change -28.4% (+10)",
+            "drawdown from 30d high -30.9% (+3)"
+          ]
+        }
+      }
+    },
+    {
+      "run_id": 2,
+      "timestamp_wib": "2026-12-09 19:19",
+      "timestamp_utc": "2026-12-09T12:19:03Z",
+      "entries": {
+        "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": {
+          "symbol": "Bonk",
+          "score": 31,
+          "verdict": "Caution",
+          "price_usd": "0.000001871",
+          "top_reasons": [
+            "modest liquidity $183,952 (< $500K) (+10)",
+            "30d change -33.0% (+10)",
+            "drawdown from 30d high -34.9% (+3)"
+          ]
+        },
+        "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm": {
+          "symbol": "$WIF",
+          "score": 43,
+          "verdict": "Caution",
+          "price_usd": "0.1147",
+          "top_reasons": [
+            "sell pressure: 59 sells vs 5 buys in 1h (+25)",
+            "30d change -27.8% (+10)",
+            "drawdown from 30d high -28.6% (+3)"
+          ]
+        },
+        "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": {
+          "symbol": "JUP",
+          "score": 48,
+          "verdict": "Avoid",
+          "price_usd": "0.1971",
+          "top_reasons": [
+            "modest liquidity $417,461 (< $500K) (+10)",
+            "sellers ahead: 133 sells vs 105 buys in 1h (+12)",
+            "30d change -17.3% (+5)"
+          ]
+        },
+        "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": {
+          "symbol": "POPCAT",
+          "score": 43,
+          "verdict": "Caution",
+          "price_usd": "0.02461",
+          "top_reasons": [
+            "sell pressure: 30 sells vs 3 buys in 1h (+25)",
+            "30d change -29.3% (+10)",
+            "drawdown from 30d high -30.9% (+3)"
+          ]
+        }
+      }
+    }
+  ]
+}
